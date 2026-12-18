@@ -1,0 +1,14 @@
+{
+  "bays": 54,
+  "test_bay_readings": 3132,
+  "accuracy_pct": 91.4,
+  "accuracy_edge_density_only_pct": 94.7,
+  "always_guess_majority_pct": 75.1,
+  "occupied_precision": 0.99,
+  "occupied_recall": 0.895,
+  "accuracy_by_weather_pct": {
+    "overcast": 98.5,
+    "rainy": 82.0,
+    "sunny": 93.5
+  }
+}
